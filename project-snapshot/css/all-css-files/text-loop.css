@@ -1,0 +1,42 @@
+/* ==========================================================================
+   TEXT LOOP COMPONENT (React Bits TextLoop Vanilla CSS + Portfolio Stage)
+   Shared root tokens come strictly from /css/common-css/common.css
+   ========================================================================== */
+
+.text-loop {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.text-loop--draggable {
+  cursor: grab;
+  touch-action: pan-y;
+}
+
+.text-loop--draggable.is-dragging {
+  cursor: grabbing;
+}
+
+.text-loop-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.text-loop-text {
+  font-family: var(--cs-font-sans, 'Inter', system-ui, sans-serif);
+  word-spacing: 0.22em;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.text-loop-measure {
+  font-family: var(--cs-font-sans, 'Inter', system-ui, sans-serif);
+  word-spacing: 0.22em;
+  visibility: hidden;
+  pointer-events: none;
+}

@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "project": {
+    "name": "Manav Tyagi Portfolio",
+    "productType": "portfolio",
+    "stack": [
+      "static HTML",
+      "CSS",
+      "vanilla JavaScript"
+    ]
+  },
+  "sources": {
+    "tokens": [
+      "css/common-css/common.css"
+    ],
+    "components": [
+      "css/all-css-files/portfolio.css",
+      "js/common-ui.js",
+      "js/more-projects.js"
+    ],
+    "assets": [],
+    "instructions": [
+      "AGENTS.md"
+    ]
+  },
+  "design": {
+    "colorMode": "dark",
+    "colors": {
+      "canvas": "#050505",
+      "surface": "#0e1218",
+      "accent": "#ff5757",
+      "text": "#ffffff"
+    },
+    "typography": {},
+    "spacing": {},
+    "radius": {},
+    "shadows": {},
+    "motion": {},
+    "density": "unknown"
+  },
+  "components": {
+    "installed": [],
+    "preferredPrimitives": [
+      ".cs-glass-card",
+      ".portfolio-btn",
+      ".apple-metric-card",
+      ".apple-pillar-item"
+    ],
+    "patterns": []
+  },
+  "constraints": {
+    "must": [
+      "Preserve section IDs, classes, scripts, links, content, and navigation contracts",
+      "Use shared common-css and common-js patterns",
+      "Role is UI/UX Designer only"
+    ],
+    "avoid": [
+      "prohibited alternate role title",
+      "new framework or Astryx migration",
+      "palette-wide restyling"
+    ]
+  },
+  "decisions": [
+    {
+      "choice": "Conservative site-wide polish",
+      "rationale": "Improve hierarchy, contrast, keyboard access, touch targets, responsive safety, reduced motion, and one original Hairline accent while preserving existing brand and content.",
+      "source": "user request"
+    }
+  ],
+  "evidence": [
+    {
+      "fact": "project.instructions",
+      "source": "AGENTS.md"
+    }
+  ],
+  "generatedAt": "2026-12-11T06:14:13.495Z"
+}

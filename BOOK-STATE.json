@@ -1,0 +1,17 @@
+{
+  "generatedAt": "2026-12-11T07:07:02.542Z",
+  "generatedDate": "2026-12-11",
+  "source": "/Users/manavtyagi/Documents/My CV",
+  "bookRoot": "/Users/manavtyagi/Documents/manavportfoliio.in rull book",
+  "productionDomain": "https://manavportfolio.in/",
+  "sourceFingerprint": "ba175b9efdb1e435fafb4d34fe273f28da1aa79f40e28a73056315ca33505077",
+  "pageCount": 10,
+  "projectFileCount": 160,
+  "projectMarkdownCount": 3,
+  "skillCount": 59,
+  "skillMarkdownCount": 61,
+  "totalSkillFileCount": 1178,
+  "assetCount": 1338,
+  "sourceFingerprintChangedSincePreviousRun": false,
+  "gitStatus": "M case-study/canopy-paws.html\n M case-study/dsk-legal.html\n M case-study/taskflow-ai.html\n M contact.html\n M css/all-css-files/case-study-v2.css\n M css/all-css-files/portfolio.css\n M css/common-css/common.css\n M index.html\n M llms.txt\n M projects.html"
+}

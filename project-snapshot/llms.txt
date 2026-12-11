@@ -1,0 +1,34 @@
+# Manav Tyagi — UI/UX Designer Portfolio
+
+> Manav Tyagi is a UI/UX Designer with 3.5+ years of experience designing websites, mobile apps, SaaS dashboards, FinTech products, and enterprise digital experiences. He is based in Township of Washington, New Jersey, USA (ET) and Vasundhara, Ghaziabad, Uttar Pradesh, India (IST), and is open to UI/UX Designer roles and collaborations in 2026. Contact: contact@manavportfolio.in · +91 73031 57792.
+
+## About
+
+- UI/UX Designer specializing in web design, mobile app design, SaaS dashboards, FinTech onboarding and KYC flows, design systems (tokenized Figma systems), UX research, wireframing, interactive prototyping, and responsive design.
+- Worked at Techfleek Technologies Pvt. Ltd. (UI/UX Designer, B2B SaaS, CRM and co-working portals), BharatEarns / Evoluto Solutions (Trade Udhar FinTech — onboarding and KYC flows with a verified +22% conversion rate lift), Ayushi Elevators (B2B platform and spec configurator, +140% commercial inquiries), and DSK Legal (corporate practice portal, +185% inquiries).
+- Tools: Figma, design systems, Bootstrap 5.3, HTML5/modern CSS, vanilla JavaScript, GSAP.
+- Locations: Township of Washington, New Jersey, USA (ET) and Vasundhara, Ghaziabad, Uttar Pradesh, India (IST).
+
+## Case Studies
+
+- [Ayushi Elevators](https://manavportfolio.in/case-study/ayushi-elevators.html): B2B elevator platform with an interactive spec configurator and CPQ quote engine; +140% commercial inquiries, -60% pre-sales support load, 0.4s instant spec retrieval.
+- [Canopy Paws](https://manavportfolio.in/case-study/canopy-paws.html): Mobile pet-care ecosystem with live GPS walk telemetry (±1.5m geo-accuracy), 32+ production screens, and a 4.9-star pet-parent rating.
+- [DKSS Legal](https://manavportfolio.in/case-study/dsk-legal.html): Corporate legal practice portal with Bar Council compliance architecture; +185% client inquiries, 85+ practice-area matrix, sub-second load times.
+- [Manav A.I.](https://manavportfolio.in/case-study/manav-ai.html): Private local-first AI assistant interface powered by Ollama with instant FAQ caching (<15ms), 128k token context, and hot-swappable models; zero cloud data egress.
+- [Taskflow AI](https://manavportfolio.in/case-study/taskflow-ai.html): Conceptual productivity workspace uniting tasks, projects, meetings, calendars, and documents across 10 connected modules, local-first and privacy-conscious by design.
+- [Selected FinTech Work](https://manavportfolio.in/case-study/selected-fintech-work.html): Home-grown re-imagined FinTech examples built from scratch — LendFlow Enterprise, FinPulse CRM, and Loan/Credit Card/Insurance API form builders — based on real BharatEarns work areas.
+
+## Pages
+
+- [Home — CV & portfolio](https://manavportfolio.in/): profile, experience, skills, selected projects, education & certifications, references, and direct contact channels.
+- [Contact](https://manavportfolio.in/contact.html): direct email, phone, and LinkedIn channels with availability across India (IST) and Township of Washington, NJ (ET), plus quick answers.
+- [Projects](https://manavportfolio.in/projects.html): archive of selected UI/UX case studies.
+- [Certificates](https://manavportfolio.in/certificates.html): Google UX Design, Google IT Support, IBM Full-Stack & React, Python Automation, and Google AI & Cloud certifications.
+
+## Contact
+
+- Email: contact@manavportfolio.in
+- Phone: +91 73031 57792
+- LinkedIn: https://www.linkedin.com/in/manavtyagi0606/
+- GitHub: https://github.com/Manav9495
+- CV (PDF): https://manavportfolio.in/manav-cv/manav-cv.pdf
